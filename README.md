@@ -15,7 +15,7 @@ A demonstration website and management platform for **Aryeh Enterprises (Pty) Lt
 
 | Role | Email | Password |
 |---|---|---|
-| Administrator | admin@aryeh.demo | Admin123! |
+| Administrator (Wicus de Beer) | wicus@aryeh.demo | Wicus123! |
 | Bookkeeper | books@aryeh.demo | Books123! |
 | Customer | customer@aryeh.demo | Customer123! |
 
